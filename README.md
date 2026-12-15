@@ -1,4 +1,4 @@
-# Yeferson Quispe
+# Yeferson
 
 ### Big Data · Ciencia de Datos · Inteligencia Artificial aplicada
 
