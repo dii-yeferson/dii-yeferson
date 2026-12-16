@@ -18,4 +18,4 @@
 - Python, SQL, R y herramientas de datos
 
 ---
-                                                dii-yeferson
+                                                @dii-yeferson
