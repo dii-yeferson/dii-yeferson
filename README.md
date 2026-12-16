@@ -1,4 +1,3 @@
-# Yeferson
 ### Big Data · Ciencia de Datos · Inteligencia Artificial aplicada
 
 [🌐 Portafolio](https://diyeferson.vercel.app) · [💼 LinkedIn](https://linkedin.com/in/di-yeferson) · [✉️ Contacto](mailto:di.yefersonx@gmail.com)
@@ -24,4 +23,4 @@
 
 ---
 
-                                               <sub>Desde Lima, Perú 🇵🇪 · 
+                                                Lima, Perú 🇵🇪
