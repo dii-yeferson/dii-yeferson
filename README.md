@@ -22,9 +22,6 @@
 - Automatización y productos digitales
 - Python, SQL, R y herramientas de datos
 
-## En qué estoy enfocado
-Seguir desarrollando productos útiles, mejorar su experiencia y comunicar con claridad cómo resuelven problemas reales.
-
 ---
 
-<sub>Desde Lima, Perú 🇵🇪 · Perfil en actualización continua</sub>
+                                               <sub>Desde Lima, Perú 🇵🇪 · 
