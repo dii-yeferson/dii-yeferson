@@ -1,6 +1,5 @@
 # Yeferson
 ### Big Data · Ciencia de Datos · Inteligencia Artificial aplicada
-Estudiante de **Big Data y Ciencia de Datos en Tecsup**, en Lima, Perú. Construyo productos y soluciones que convierten datos e IA en herramientas útiles para finanzas, educación, industria y energía.
 
 [🌐 Portafolio](https://diyeferson.vercel.app) · [💼 LinkedIn](https://linkedin.com/in/di-yeferson) · [✉️ Contacto](mailto:di.yefersonx@gmail.com)
 
